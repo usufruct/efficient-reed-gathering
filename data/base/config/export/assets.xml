@@ -1,0 +1,15 @@
+<ModOps>
+  <ModOp GUID="5849" Merge="FactoryBase">
+    <FactoryBase>
+      <CycleTime>30</CycleTime>
+    </FactoryBase>
+  </ModOp>
+  <ModOp GUID="5849" Merge="ModuleOwner/ModuleLimits">
+    <ModuleLimits>
+      <Main>
+        <Limit>100</Limit>
+      </Main>
+    </ModuleLimits>
+  </ModOp>
+</ModOps>
+
