@@ -1,10 +1,10 @@
 {
-  "ModID": "efficient-reed-gathering-scaledape",
+  "ModID": "efficient-reed-gatherers-scaledape",
   "Version": "1.0.0",
   "Anno": 8,
   "Difficulty": "easier",
   "ModName": {
-    "English": "Efficient Reed Gathering"
+    "English": "Efficient Reed Gatherers"
   },
   "Category": {
     "English": "Mod"
